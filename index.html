@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ta'wil Mimpi - Memahami Mimpi dengan Hadits Nabi</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f9;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+        }
+        header {
+            background-color: #1a2a6c;
+            color: #fff;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 1.25rem;
+        }
+        .nav-container {
+            display: flex;
+            align-items: center;
+        }
+        .nav-label {
+            margin-right: 10px;
+            font-weight: bold;
+            font-size: 0.95rem;
+        }
+        select {
+            padding: 8px 12px;
+            font-size: 0.95rem;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+            background-color: #fff;
+            cursor: pointer;
+            outline: none;
+            min-width: 320px;
+        }
+        .iframe-container {
+            flex: 1;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>E-Book Interaktif & Review Website</h1>
+    <div class="nav-container">
+        <span class="nav-label">Pilih Konten:</span>
+        <select id="menuNavigasi" onchange="navigasiHalaman(this.value)">
+            <!-- Kelompok Menu Pertama: Buku Digital Utama -->
+            <optgroup label="ISI BUKU: Ta'wil Mimpi">
+                <option value="homepage.html">Halaman Sampul (Beranda)</option>
+                <option value="kata_pengantar.html">Kata Pengantar</option>
+                <option value="pendahuluan.html">Pendahuluan</option>
+                <option value="bab1.html">BAB I: Ta'bir Mimpi Dalam Islam (Semua)</option>
+                <option value="bab1.html#definisi">&nbsp;&nbsp;&nbsp;&nbsp;A. Definisi Mimpi</option>
+                <option value="bab1.html#pandangan">&nbsp;&nbsp;&nbsp;&nbsp;B. Pandangan Islam</option>
+                <option value="bab1.html#pentingnya">&nbsp;&nbsp;&nbsp;&nbsp;C. Pentingnya Tafsir Mimpi</option>
+                <option value="bab2.html">BAB II: Klasifikasi Mimpi (Semua)</option>
+                <option value="bab2.html#benar">&nbsp;&nbsp;&nbsp;&nbsp;A. Mimpi yang Benar</option>
+                <option value="bab2.html#setan">&nbsp;&nbsp;&nbsp;&nbsp;B. Mimpi dari Setan</option>
+                <option value="bab2.html#sendiri">&nbsp;&nbsp;&nbsp;&nbsp;C. Mimpi dari Diri Sendiri</option>
+                <option value="bab2.html#tanda">&nbsp;&nbsp;&nbsp;&nbsp;D. Tanda-Tanda Mimpi Benar</option>
+                <option value="bab3.html">BAB III: Etika dan Adab Bermimpi (Semua)</option>
+                <option value="bab3.html#syukur">&nbsp;&nbsp;&nbsp;&nbsp;A. Menceritakan Mimpi Baik</option>
+                <option value="bab3.html#buruk">&nbsp;&nbsp;&nbsp;&nbsp;B. Tidak Menceritakan Mimpi Buruk</option>
+                <option value="bab3.html#bohong">&nbsp;&nbsp;&nbsp;&nbsp;C. Tidak Menambah-Nambahkan</option>
+                <option value="bab3.html#ahli">&nbsp;&nbsp;&nbsp;&nbsp;D. Memohon Tafsir kepada Ahli</option>
+                <option value="bab4.html">BAB IV: Tafsir & Kebenaran Rasulullah (Semua)</option>
+                <option value="bab4.html#gembira">&nbsp;&nbsp;&nbsp;&nbsp;A. Kabar Gembira Dari Rasulullah</option>
+                <option value="bab4.html#melihat">&nbsp;&nbsp;&nbsp;&nbsp;B. Mimpi Melihat Rasulullah</option>
+                <option value="bab4.html#contoh">&nbsp;&nbsp;&nbsp;&nbsp;C. Ta’bir Mimpi dalam Hadits</option>
+            </optgroup>
+
+            <!-- Kelompok Menu Kedua: Dokumen Review Website -->
+            <optgroup label="REVIEW WEBSITE (PDF)">
+                <option value="review_website_1.pdf">Review Website 1</option>
+                <option value="review_website_2.pdf">Review Website 2</option>
+                <option value="review_website_3.pdf">Review Website 3</option>
+                <option value="review_website_4.pdf">Review Website 4</option>
+                <option value="review_website_5.pdf">Review Website 5</option>
+            </optgroup>
+        </select>
+    </div>
+</header>
+
+<div class="iframe-container">
+    <iframe id="kontenBingkai" src="homepage.html" title="Konten Interaktif"></iframe>
+</div>
+
+<script>
+    function navigasiHalaman(url) {
+        document.getElementById('kontenBingkai').src = url;
+    }
+</script>
+
+</body>
+</html>
